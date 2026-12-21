@@ -27,6 +27,9 @@ TODO: confirm that the project follows Semantic Versioning. The repository conta
 
 ### Security
 
+- Go 1.26.1 → 1.27.5: moves to the supported Go 1.27 line and its security fixes
+  (GO-2026-7052, GO-2026-7051, GO-2026-7049, GO-2026-7039 and earlier 1.26 standard-library fixes).
+- `golang.org/x/net` v0.65.0 and `golang.org/x/text` v0.45.0 (govulncheck findings).
 ## Release history
 
 No past release is recorded in this file, because none could be confirmed from the repository.

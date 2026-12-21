@@ -7,7 +7,7 @@ change must pass — including the documentation it must carry.
 
 ## Getting set up
 
-Prerequisites: Go 1.26+ (`README.md`; `go.mod` pins `go 1.26.1`) and a JFrog
+Prerequisites: Go 1.27+ (`README.md`; `go.mod` pins `go 1.27.5`) and a JFrog
 Artifactory instance with an access token (`README.md`).
 
 ```bash

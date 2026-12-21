@@ -6,7 +6,7 @@ Built with Go + Gin + htmx — server-rendered HTML with htmx partial swaps and 
 
 ## Prerequisites
 
-- Go 1.26+
+- Go 1.27+
 - A JFrog Artifactory instance with an access token (and optionally Xray for vulnerability data). The vulnerable/fixed version columns of the vulnerability report use Xray's component export (`POST /xray/api/v1/component/exportDetails`), one call per package with findings. If the token can't call it, the report still loads, the version columns show —, and a notice gives the number of affected packages.
 
 ## Setup
