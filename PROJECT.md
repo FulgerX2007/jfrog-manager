@@ -20,7 +20,7 @@ here. Read this before changing code. Keep it current (see CONTRIBUTING.md).
 
 ## 2. Technology stack
 
-- **Language(s) & version:** Go 1.26.1 (`go.mod`, module `jfrog_manager`). HTML templates with inline CSS and JavaScript (`templates/layout.html`).
+- **Language(s) & version:** Go 1.27.5 (`go.mod`, module `jfrog_manager`). HTML templates with inline CSS and JavaScript (`templates/layout.html`).
 - **Frameworks / key libraries:**
   - `github.com/gin-gonic/gin` v1.12.0 — HTTP router and middleware (`go.mod`, `main.go`).
   - `github.com/joho/godotenv` v1.5.1 — loads `.env` (`go.mod`, `internal/config/config.go`).
